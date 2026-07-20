@@ -119,7 +119,6 @@
       padding: 40px 30px;
     }
 
-   /* PASTE THIS NEW BLOCK */
     .name-card h1 {
       font-size: 2.2rem;
       font-weight: 700;
@@ -168,7 +167,7 @@
       color: var(--accent);
     }
 
-    /* WORK EXPERIENCE & EDUCATION ITEMS */
+    /* WORK EXPERIENCE, EDUCATION, PROJECTS ITEMS */
     .item-block {
       padding-left: 16px;
       border-left: 2px solid rgba(255, 255, 255, 0.1);
@@ -232,7 +231,32 @@
       color: var(--accent);
     }
 
-    /* 6. SKILLS SECTION */
+    /* ADDITIONAL INFORMATION SUB-SECTION FORMATTING */
+    .info-group {
+      margin-bottom: 20px;
+    }
+
+    .info-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-group-title {
+      font-size: 0.95rem;
+      color: #ffffff;
+      font-weight: 600;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .info-sub-label {
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin: 10px 0 6px 0;
+    }
+
     .skills-grid {
       display: flex;
       flex-wrap: wrap;
@@ -345,9 +369,9 @@
       </div>
     </section>
 
-    <!-- 4. EDUCATION & PROJECTS -->
+    <!-- 4. EDUCATION -->
     <section class="resume-card">
-      <div class="card-title"><i class="fa-solid fa-graduation-cap"></i> Education & Projects</div>
+      <div class="card-title"><i class="fa-solid fa-graduation-cap"></i> Education</div>
 
       <div class="item-block">
         <div class="item-header">
@@ -357,23 +381,29 @@
           </div>
           <span class="date-badge">Graduated May 2026</span>
         </div>
-
-        <div style="margin-top: 15px;">
-          <strong style="color: #ffffff; font-size: 0.9rem;"><i class="fa-solid fa-diagram-project" style="color: var(--accent);"></i> Projects:</strong>
-          <ul class="clean-list" style="margin-top: 6px;">
-            <li>
-              <strong>Thesis Project:</strong> IOT-Based Surface Methane Emissions Monitoring System with Environmental Data Visualization in San Isidro Naga City Sanitary Landfill.
-              <ul class="clean-list" style="margin-left: 10px;">
-                <li>Awarded and funded by <strong>Idea2Startup</strong>, Naga City.</li>
-                <li>Tested, calibrated, and successfully implemented the system.</li>
-              </ul>
-            </li>
-          </ul>
-        </div>
       </div>
     </section>
 
-    <!-- 5. CERTIFICATIONS -->
+    <!-- 5. PROJECTS -->
+    <section class="resume-card">
+      <div class="card-title"><i class="fa-solid fa-diagram-project"></i> Projects</div>
+
+      <div class="item-block">
+        <div class="item-header">
+          <div>
+            <div class="item-title">Thesis Project</div>
+            <div class="item-sub">IOT-Based Surface Methane Emissions Monitoring System with Environmental Data Visualization</div>
+          </div>
+          <span class="date-badge">San Isidro Naga City Sanitary Landfill</span>
+        </div>
+        <ul class="clean-list">
+          <li>Awarded and funded by <strong>Idea2Startup</strong>, Naga City.</li>
+          <li>Tested, calibrated, and successfully implemented the system.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. CERTIFICATIONS -->
     <section class="resume-card">
       <div class="card-title"><i class="fa-solid fa-certificate"></i> Certifications</div>
       <ul class="clean-list">
@@ -383,38 +413,59 @@
       </ul>
     </section>
 
-    <!-- 6. SKILLS -->
+    <!-- 7. ADDITIONAL INFORMATION -->
     <section class="resume-card">
-      <div class="card-title"><i class="fa-solid fa-gears"></i> Skills</div>
+      <div class="card-title"><i class="fa-solid fa-circle-info"></i> Additional Information</div>
 
-      <p style="font-size: 0.85rem; color: var(--accent); margin-bottom: 8px; font-weight: 600;">TECHNICAL SKILLS</p>
-      <div class="skills-grid" style="margin-bottom: 18px;">
-        <span class="skill-chip"><i class="fa-solid fa-microchip"></i> Eagle</span>
-        <span class="skill-chip"><i class="fa-solid fa-wave-square"></i> LTspice</span>
-        <span class="skill-chip"><i class="fa-solid fa-bolt"></i> Proteus</span>
-        <span class="skill-chip"><i class="fa-solid fa-flask"></i> LabVIEW</span>
-        <span class="skill-chip"><i class="fa-solid fa-drafting-compass"></i> AutoCAD / LibreCAD</span>
-        <span class="skill-chip"><i class="fa-solid fa-network-wired"></i> Cisco</span>
-        <span class="skill-chip"><i class="fa-brands fa-square-js"></i> C++</span>
-        <span class="skill-chip"><i class="fa-brands fa-java"></i> Java</span>
-        <span class="skill-chip"><i class="fa-brands fa-html5"></i> HTML</span>
-        <span class="skill-chip"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
-        <span class="skill-chip"><i class="fa-solid fa-code"></i> VS Code</span>
-        <span class="skill-chip"><i class="fa-solid fa-robot"></i> Arduino UNO</span>
-        <span class="skill-chip"><i class="fa-solid fa-square-root-variable"></i> MATLAB</span>
-        <span class="skill-chip"><i class="fa-brands fa-linux"></i> Linux</span>
-        <span class="skill-chip"><i class="fa-brands fa-aws"></i> AWS / IaaS</span>
-        <span class="skill-chip"><i class="fa-solid fa-cloud"></i> Adafruit IO</span>
-        <span class="skill-chip"><i class="fa-solid fa-infinity"></i> CI/CD Pipeline</span>
+      <!-- Technical Skills Group -->
+      <div class="info-group">
+        <div class="info-group-title"><i class="fa-solid fa-gears" style="color: var(--accent);"></i> Technical Skills</div>
+        
+        <div class="info-sub-label">Electronics Designing</div>
+        <div class="skills-grid">
+          <span class="skill-chip"><i class="fa-solid fa-microchip"></i> Eagle</span>
+          <span class="skill-chip"><i class="fa-solid fa-wave-square"></i> LTspice</span>
+          <span class="skill-chip"><i class="fa-solid fa-bolt"></i> Proteus</span>
+          <span class="skill-chip"><i class="fa-solid fa-flask"></i> LabVIEW</span>
+          <span class="skill-chip"><i class="fa-solid fa-drafting-compass"></i> LibreCAD / AutoCAD</span>
+          <span class="skill-chip"><i class="fa-solid fa-network-wired"></i> Cisco</span>
+        </div>
+
+        <div class="info-sub-label">Programming Languages / Tools</div>
+        <div class="skills-grid">
+          <span class="skill-chip"><i class="fa-brands fa-square-js"></i> C++</span>
+          <span class="skill-chip"><i class="fa-brands fa-java"></i> Java</span>
+          <span class="skill-chip"><i class="fa-brands fa-html5"></i> HTML</span>
+          <span class="skill-chip"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+          <span class="skill-chip"><i class="fa-solid fa-code"></i> VS Code</span>
+          <span class="skill-chip"><i class="fa-solid fa-robot"></i> Arduino UNO</span>
+          <span class="skill-chip"><i class="fa-solid fa-square-root-variable"></i> MATLAB</span>
+          <span class="skill-chip"><i class="fa-brands fa-linux"></i> Linux</span>
+          <span class="skill-chip"><i class="fa-brands fa-aws"></i> AWS / IaaS</span>
+          <span class="skill-chip"><i class="fa-solid fa-cloud"></i> Adafruit IO</span>
+          <span class="skill-chip"><i class="fa-solid fa-infinity"></i> CI/CD Pipeline</span>
+        </div>
+
+        <div class="info-sub-label">MS Office</div>
+        <div class="skills-grid">
+          <span class="skill-chip"><i class="fa-solid fa-file-excel"></i> MS Office Suite</span>
+        </div>
+
+        <div class="info-sub-label">Editing Tools</div>
+        <div class="skills-grid">
+          <span class="skill-chip"><i class="fa-solid fa-palette"></i> Canva</span>
+          <span class="skill-chip"><i class="fa-solid fa-video"></i> Filmora</span>
+          <span class="skill-chip"><i class="fa-solid fa-scissors"></i> CapCut</span>
+        </div>
       </div>
 
-      <p style="font-size: 0.85rem; color: var(--accent); margin-bottom: 8px; font-weight: 600;">TOOLS & SOFT SKILLS</p>
-      <div class="skills-grid">
-        <span class="skill-chip"><i class="fa-solid fa-file-excel"></i> MS Office</span>
-        <span class="skill-chip"><i class="fa-solid fa-palette"></i> Canva</span>
-        <span class="skill-chip"><i class="fa-solid fa-video"></i> Filmora / CapCut</span>
-        <span class="skill-chip"><i class="fa-solid fa-comments"></i> Communication Skills</span>
-        <span class="skill-chip"><i class="fa-solid fa-wrench"></i> Hardware & Software Support</span>
+      <!-- Soft Skills Group -->
+      <div class="info-group" style="margin-top: 25px;">
+        <div class="info-group-title"><i class="fa-solid fa-user-check" style="color: var(--accent);"></i> Soft Skills</div>
+        <div class="skills-grid">
+          <span class="skill-chip"><i class="fa-solid fa-comments"></i> Communication Skills</span>
+          <span class="skill-chip"><i class="fa-solid fa-wrench"></i> Troubleshooting (Software & Hardware Support)</span>
+        </div>
       </div>
     </section>
 
