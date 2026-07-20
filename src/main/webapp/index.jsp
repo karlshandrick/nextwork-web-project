@@ -325,10 +325,10 @@
           <i class="fa-solid fa-phone"></i> 09468734810
         </div>
         <div class="contact-btn" onclick="copyText('LEROUCHE100@GMAIL.COM', 'Email')">
-          <i class="fa-solid fa-envelope"></i> LEROUCHE100@GMAIL.COM
+          <i class="fa-solid fa-envelope"></i> LEROUCHE100@gmail.com
         </div>
         <div class="contact-btn" onclick="copyText('Naga City, Camarines Sur', 'Location')">
-          <i class="fa-solid fa-location-dot"></i> Naga City, Cam. Sur
+          <i class="fa-solid fa-location-dot"></i> Naga City, Philippines
         </div>
       </div>
     </section>
