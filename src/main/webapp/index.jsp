@@ -446,9 +446,11 @@
           <span class="skill-chip"><i class="fa-solid fa-infinity"></i> CI/CD Pipeline</span>
         </div>
 
-        <div class="info-sub-label">MS Office</div>
+        <div class="info-sub-label">Microsoft</div>
         <div class="skills-grid">
-          <span class="skill-chip"><i class="fa-solid fa-file-excel"></i> MS Office Suite</span>
+          <span class="skill-chip"><i class="fa-solid fa-file-excel"></i> MS Office</span>
+          <span class="skill-chip"><i class="fa-solid fa-cloud"></i> MS 365</span>
+          <span class="skill-chip"><i class="fa-solid fa-server"></i> MS Azure</span>
         </div>
 
         <div class="info-sub-label">Editing Tools</div>
